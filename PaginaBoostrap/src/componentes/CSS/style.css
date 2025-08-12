@@ -1,0 +1,12 @@
+.bonitinho{
+    margin: 5px;
+    border: 1px solid;
+    padding: 10px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.bonitinho:hover{
+    background-color: #0D6EFD;
+    color: white;
+}
