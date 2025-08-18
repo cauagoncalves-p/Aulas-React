@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.logo{
+    background-image: url(./assets/logo.png);
+}
+
+.navbar{
+    width: 100%;
+    align-items: center;
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+}
+
+.navbar-div{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.navbar-left .logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+.navbar-center{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.navbar-center .nav-links{
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-center .nav-links li{
+    margin-right: 1rem;
+}
+
+.navbar-center .nav-links a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar-right{
+    display: flex;
+}
+
+.button-start{
+    background-color: yellow;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    width: 100px;
+    font-weight: 700;
+    font-style: normal;
+    font-family: "PT Sans", sans-serif;
+}

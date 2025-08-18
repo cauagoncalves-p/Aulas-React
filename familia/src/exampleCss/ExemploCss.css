@@ -1,0 +1,22 @@
+.conteudo{
+    background-color: aqua;
+}
+
+.titulo{
+    color: blue;
+    font-family: sans-serif;
+}
+
+.paragrafo{
+    padding: 50px;
+}
+
+#btnOla{
+    background-color: blueviolet;
+    color: white;
+    padding: 10px;
+    width: 150px;
+    margin-top: 50px;
+    border: 5px solid;
+    border-radius: 10px;
+}

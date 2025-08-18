@@ -1,15 +1,13 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import UseStateEX from './useState/UseState'
-import Contador from './usestate/Contador'
-import Objeto from './usestate/Objeto'
-import Pessoa from './usestate/Pessoa'
-import Hambuger from './usestate/Hamburhuer'
-import Formulario2 from './formulario/Formulario2'
+import 'bootstrap/dist/css/bootstrap.min.css';
+import ExemploEstiloExterno from './exampleCss/ExemploEstiloExterno'
+import NavBar from './exampleCss/NavBar,';
+import NavBarExample from './ExercicioNavBar/NavBar';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Formulario2/>
+    <NavBarExample/>
   </StrictMode>,
 )
